@@ -1,0 +1,16 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-01-28 16:47:28 +0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:old_growth_pine_taiga": "2026-01-28 16:48:09 +0300",
+      "minecraft:taiga": "2026-01-28 16:47:29 +0300"
+    },
+    "done": false
+  },
+  "DataVersion": 3465
+}
